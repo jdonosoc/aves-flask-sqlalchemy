@@ -42,3 +42,52 @@ Endpoints dedicados en Flask que realizan agregaciones sobre la base de datos y 
 * **Distribución geográfica (Barras):** Total de voluntarios registrados por comuna.
 
 ![Panel de Estadísticas](docs/stats.png)
+
+## 🗄️ Estructura del Proyecto y Modelo de Datos
+
+```text
+aves-flask/
+├── docs/
+│   ├── avist.png
+│   ├── index.png
+│   ├── listado.png
+│   ├── registro.png
+│   └── stats.png
+├── flaskapp/
+│   ├── database/
+│   │   ├── aves.sql
+│   │   ├── region-comuna.sql
+│   │   ├── tabla-comentario.sql
+│   │   └── tarea2.sql
+│   ├── static/
+│   │   ├── css/
+│   │   │   ├── avistamientos.css
+│   │   │   ├── base.css
+│   │   │   └── visualizar_avistamiento.css
+│   │   ├── js/
+│   │   │   ├── coments.js
+│   │   │   ├── listado.js
+│   │   │   ├── select.js
+│   │   │   ├── stats.js
+│   │   │   ├── validador_avistamientos.js
+│   │   │   └── validador_registro.js
+│   │   ├── uploads/
+│   │   └── condor1.jpg
+│   ├── templates/
+│   │   ├── avistamiento.HTML
+│   │   ├── base.HTML
+│   │   ├── estadisticas.HTML
+│   │   ├── index.HTML
+│   │   ├── listado.HTML
+│   │   ├── registro.HTML
+│   │   └── visualizar_avistamiento.HTML
+│   ├── utils/
+│   │   └── validations.py
+│   ├── app.py
+│   ├── models.py
+│   └── requeriments.txt
+└── sql/
+    ├── aves.sql
+    ├── aves_chile.sql
+    ├── region-comuna.sql
+    └── tabla-comentario.sql
